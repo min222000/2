@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>蛋價紀錄</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>蛋價紀錄</h1>
+
+  <div>
+    <label>日期: <input type="date" id="date"></label>
+    <label>品項: <input type="text" id="name" placeholder="例如：便利商店茶葉蛋"></label>
+    <label>價格: <input type="number" id="price" step="0.01" placeholder="13"></label>
+    <button id="addBtn">新增</button>
+  </div>
+
+  <div style="margin-top:12px">
+    <label>搜尋: <input type="search" id="search" placeholder="輸入品項關鍵字"></label>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>日期</th><th>品項</th><th>價格</th></tr>
+    </thead>
+    <tbody id="list"></tbody>
+  </table>
+
+  <script src="/script.js"></script>
+</body>
+</html>
